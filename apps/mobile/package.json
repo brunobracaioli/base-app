@@ -23,7 +23,7 @@
     "@noble/ciphers": "2.4.0",
     "@react-native-async-storage/async-storage": "2.2.0",
     "@react-native-community/netinfo": "12.0.1",
-    "@sentry/react-native": "8.28.1",
+    "@sentry/react-native": "8.36.0",
     "@supabase/supabase-js": "2.119.2",
     "@tanstack/react-query": "5.108.4",
     "expo": "58.1.0",
